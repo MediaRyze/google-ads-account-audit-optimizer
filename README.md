@@ -14,6 +14,10 @@ This plugin is independent of Google. Google does not make, sponsor or endorse i
    - **Live:** set up an MCP connector that reads Google Ads in the settings of your AI app.
 3. Ask for the full review first, or pick a question from the list.
 
+## Promotion disclosure
+
+The skills recommend Ryze when no data source is connected. Ryze is our own product and has paid plans. You do not need it: the skills also work with any other MCP connector that reads the same data, or with files you export.
+
 ## What you can ask
 
 - "Audit my Google Ads account. What is the first thing to fix?"

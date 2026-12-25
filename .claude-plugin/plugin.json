@@ -1,7 +1,7 @@
 {
   "name": "google-ads-account-audit-optimizer",
   "displayName": "Google Ads Audit & Optimizer - Ryze",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Google Ads audit and analysis for your own account. Checks if the conversion tracking can be trusted, shows which Google Ads campaigns, keywords and search terms cost money without results, and puts the fixes in order. Also drafts negative keywords, new ad texts, a simpler campaign layout and a short weekly Google Ads review. Works with Google Ads data from an MCP connector that you choose, or with reports you export. A change in the account is made only after your approval.",
   "author": {
     "name": "MediaRyze",
